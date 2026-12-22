@@ -17,14 +17,6 @@ An NLP project that detects phishing emails using **BERT** and **PyTorch**. To c
 
 ---
 
-## 🛠️ Tech Stack
-
-- **Deep Learning & NLP:** PyTorch, BERT, NLTK
-- **Workflow:** Active Learning
-- **Environment:** Google Colab
-
----
-
 ## 🔗 Project Resources
 
 | Resource | Link |
